@@ -5,6 +5,8 @@ import Home from './Pages/Home';
 import Dev from './Pages/Dev';
 import GetArticleRoutes from './ArticleRegistry';
 
+import {Book, BookPage} from "./Articles/ArticleSnippets"
+
 function App() {
   
   return (
