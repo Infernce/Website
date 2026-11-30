@@ -46,34 +46,68 @@ export function Book ({children}: BookProps) {
     }
 
     return (
-        <div className="book"
-                tabIndex={0}
-                onKeyDown={handleKeyDown}>
-            <div className="bookPage">
-                {pages[pageNum] ?? null}
-            </div>
-            <div className="bookUI">
-                <button onClick={PrevPage}>
-                PREV PAGE
-                </button>
+        <div>
+            {(() => {
+                if(pageNum == 0){
+                    return(
+                        <button className="frontBook" onClick={() => {NextPage()}}>
+                            <div className="frontPage">
+                                {pages[pageNum]}
+                            </div>
+                        </button>
+                    )
+                }
 
-                <input
-                    type="text"
-                    value={pageNum}
-                    onChange={(e) => {
-                        const value = e.target.value;
-                        if (/^\d*$/.test(value) && (Number(e.target.value) >= 0 && Number(e.target.value) <= pages.length - 1)) {
-                            setPageNum(Number(value));
-                        }}}>
-
-                </input>
-
-                <button onClick={NextPage}>
-                    NEXT PAGE
-                </button>
-            </div>
-            
+                else{
+                    return(
+                        <div className="book">
+                            <button className="leftPage" onClick={() => {PrevPage()}}>
+                                {(() =>{
+                                    if(pages[pageNum * 2 - 1] != null){
+                                        return(
+                                            <div style={{width: "100%", height: "100%"}}>
+                                                <div className="pageContent">
+                                                    {pages[pageNum * 2 - 1]}
+                                                </div>
+                                                <div className="pageNumber">
+                                                    <p>{pageNum * 2 - 1}</p>
+                                                </div>
+                                            </div>
+                                        )
+                                    }
+                        
+                                    return(
+                                        <div/>
+                                    )
+                                    
+                                })()}
+                            </button>
+                            <button className="rightPage" onClick={() => {NextPage()}}>
+                                {(() =>{
+                                    if(pages[pageNum * 2] != null){
+                                       return(
+                                            <div style={{width: "100%", height: "100%"}}>
+                                                <div className="pageContent">
+                                                    {pages[pageNum * 2]}
+                                                </div>
+                                                <div className="pageNumberRight">
+                                                    <p>{pageNum * 2}</p>
+                                                </div>
+                                            </div>
+                                        )
+                                    }
+                                    
+                                    return(
+                                        <div/>
+                                    )
+                                })()}
+                            </button>
+                        </div>
+                    )
+                }
+            })()}
         </div>
+        
     );
 }
 

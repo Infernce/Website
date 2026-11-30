@@ -42,9 +42,78 @@
 
 .book {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    width: 1000px;
+    height: 500px;
+    margin: 0;
+    background-color: burlywood;
+    border-radius: 5px;
+    padding: 7px;
+    gap: 7px;
+}
+
+.frontBook{
+    display: flex;
+    flex-direction: row;
+    width: 500px;
+    height: 500px;
+    margin: 0;
+    background-color: burlywood;
+    border-radius: 5px;
+    padding: 7px;
+    gap: 7px;
+    
+}
+
+.frontPage{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
     width: 100%;
-    height: 100svh;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    color: black;
+}
+
+.leftPage{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 50%;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    color: black;
+}
+
+.rightPage{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 50%;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    color: black;
+}
+
+.pageContent{
+    width: 100%;
+    height: 95%;
+}
+
+.pageNumber{
+    display: flex;
+    width: 100%;
+    height: 5%;
+}
+
+.pageNumberRight {
+    display: flex;
+    width: 100%;
+    height: 5%;
+    justify-content: flex-end;
+}
+
+.pageNumberRight p {
     margin: 0;
 }
 
