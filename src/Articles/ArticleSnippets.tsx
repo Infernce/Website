@@ -46,11 +46,14 @@ export function Book ({children}: BookProps) {
     }
 
     return (
-        <div>
+        <div className="bookContainer" tabIndex={0} onKeyDown={handleKeyDown}>
             {(() => {
                 if(pageNum == 0){
                     return(
                         <button className="frontBook" onClick={() => {NextPage()}}>
+                            <div className="binder">
+
+                            </div>
                             <div className="frontPage">
                                 {pages[pageNum]}
                             </div>
@@ -114,8 +117,6 @@ export function Book ({children}: BookProps) {
 export function BookPage ({children}: {children: React.ReactNode})
 {
     return (
-        <div>
-            {children}
-        </div>
+            children
     )
 }

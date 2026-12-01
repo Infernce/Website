@@ -40,13 +40,21 @@
     padding-top: 3px;
 }
 
+.bookContainer{
+    display: flex;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
 .book {
     display: flex;
     flex-direction: row;
-    width: 1000px;
-    height: 500px;
+    width: 90%;
+    height: 90%;
     margin: 0;
-    background-color: burlywood;
+    background-color: rgb(33, 18, 11);
     border-radius: 5px;
     padding: 7px;
     gap: 7px;
@@ -55,22 +63,26 @@
 .frontBook{
     display: flex;
     flex-direction: row;
-    width: 500px;
-    height: 500px;
+    width: 45%;
+    height: 90%;
     margin: 0;
-    background-color: burlywood;
+    background-color: rgb(33, 18, 11);
     border-radius: 5px;
     padding: 7px;
-    gap: 7px;
-    
+}
+
+.binder{
+    height: 100%;
+    width: 5%;
+    background-color:rgb(33, 18, 11);
 }
 
 .frontPage{
     display: flex;
     flex-direction: row;
     height: 100%;
-    width: 100%;
-    background-color: whitesmoke;
+    width: 95%;
+    background-color: rgb(220, 197, 164);
     border-radius: 5px;
     color: black;
 }
@@ -103,13 +115,13 @@
 .pageNumber{
     display: flex;
     width: 100%;
-    height: 5%;
+    height: fit-content;
 }
 
 .pageNumberRight {
     display: flex;
     width: 100%;
-    height: 5%;
+    height: auto;
     justify-content: flex-end;
 }
 
