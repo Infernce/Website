@@ -4,6 +4,8 @@
     border-radius: 10px;
     width: 100vw;
     height: 100vh;
+    min-height: 1000px;
+    min-width: 1920px;
     align-items: center;
     justify-content: center;
 }

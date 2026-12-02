@@ -24,7 +24,7 @@ export function Book ({children}: BookProps) {
     const [pageNum, setPageNum] = useState<number>(0);
 
     function NextPage () {
-        if(pages.length - 1 > pageNum)
+        if(Math.ceil((pages.length - 1)/2) > pageNum)
         {
             setPageNum(pageNum + 1);
         }
@@ -73,6 +73,9 @@ export function Book ({children}: BookProps) {
                                                     {pages[pageNum * 2 - 1]}
                                                 </div>
                                                 <div className="pageNumber">
+                                                    <div className="pageNumberBar">
+
+                                                    </div>
                                                     <p>{pageNum * 2 - 1}</p>
                                                 </div>
                                             </div>
@@ -93,7 +96,10 @@ export function Book ({children}: BookProps) {
                                                 <div className="pageContent">
                                                     {pages[pageNum * 2]}
                                                 </div>
-                                                <div className="pageNumberRight">
+                                                <div className="pageNumber">
+                                                    <div className="pageNumberBar">
+
+                                                    </div>
                                                     <p>{pageNum * 2}</p>
                                                 </div>
                                             </div>
