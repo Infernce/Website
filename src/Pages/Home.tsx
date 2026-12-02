@@ -5,7 +5,8 @@ export default function Home() {
     return (
         <div className="home">
             <div className="homeHeader">
-                
+                <img src='Open_book_logo.svg'/>
+                <p>LearnTech CpE</p>
             </div>
             <div className="homeBook">
                 <TCW />
